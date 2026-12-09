@@ -1,0 +1,12 @@
+time,command,solution_sha,outcome
+2026-12-09T11:45:04+07:00,check,0d10467950e9,error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 4-5: character maps to <undefined>
+2026-12-09T11:45:17+07:00,predict A,0d10467950e9,ok
+2026-12-09T11:46:17+07:00,A,0d10467950e9,ok; lần 1; chọn σa 4 · σR×3
+2026-12-09T11:46:30+07:00,predict B,0d10467950e9,ok
+2026-12-09T11:48:56+07:00,B,0d10467950e9,ok; lần 1; chọn + ByteTrack 2 tầng
+2026-12-09T11:49:03+07:00,predict C,0d10467950e9,ok
+2026-12-09T11:49:38+07:00,C,0d10467950e9,ok; lần 1; chọn n_init 3 · max_age 10
+2026-12-09T11:49:53+07:00,diagnose tuning,0d10467950e9,ok; cấu hình C
+2026-12-09T11:49:53+07:00,predict D,0d10467950e9,ok
+2026-12-09T11:50:15+07:00,D,0d10467950e9,ok; tuning; tuoi20
+2026-12-09T11:50:39+07:00,D --final,0d10467950e9,ok; tuoi20
